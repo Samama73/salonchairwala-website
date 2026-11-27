@@ -14,7 +14,7 @@ export default function JsonLd() {
         },
         "image": "https://www.salonchairwala.com/products/logo.webp",
         "email": "redwalenterprises@gmail.com",
-        "telephone": "+91-9145097466",
+        "telephone": "+91-9403890310",
         "sameAs": [
           "https://www.instagram.com/salonchairwala",
           "https://www.facebook.com/salonchairwala"
@@ -26,20 +26,20 @@ export default function JsonLd() {
         "name": "Salon Chair Wala",
         "image": "https://www.salonchairwala.com/products/logo.webp",
         "url": "https://www.salonchairwala.com",
-        "telephone": "+91-9145097466",
+        "telephone": "+91-9403890310",
         "email": "redwalenterprises@gmail.com",
         "priceRange": "₹₹",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "206, F4 Building, Bhumi World, Bhiwandi-Kalyan Bypass",
-          "addressLocality": "Bhiwandi",
+          "addressLocality": "Kalyan",
           "addressRegion": "Maharashtra",
           "addressCountry": "IN"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 19.30023,
-          "longitude": 73.05881
+          "latitude": 19.265143366075957,
+          "longitude": 73.07256894293776
         },
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",

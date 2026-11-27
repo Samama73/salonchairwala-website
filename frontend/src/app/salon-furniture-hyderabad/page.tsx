@@ -64,7 +64,7 @@ const hyderabadFaqs = [
   },
 ];
 
-const WHATSAPP_NUMBER = "919145097466";
+const WHATSAPP_NUMBER = "919403890310";
 const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hi, I'm setting up a salon in Hyderabad and need furniture. Can you share a quote?"
 )}`;

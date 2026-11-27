@@ -59,8 +59,8 @@ export default function AboutPage() {
       <main className="bg-slate-50 overflow-hidden font-sans selection:bg-red-900 selection:text-white">
       <BreadcrumbJsonLd
         items={[
-          { name: "Home", url: "https://www.salonchairwala.com" },
-          { name: "About Us", url: "https://www.salonchairwala.com/about" },
+          { name: "Home", url: "https://www.salonchairwala.com/" },
+          { name: "About Us", url: "https://www.salonchairwala.com/about/" },
         ]}
       />
 

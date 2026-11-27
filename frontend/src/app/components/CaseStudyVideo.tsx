@@ -6,9 +6,11 @@ import { useRef, useState } from "react";
 export default function CaseStudyVideo({
   video,
   ariaLabel,
+  videoClassName = "w-full h-[320px] md:h-[420px] object-cover",
 }: {
   video: string;
   ariaLabel?: string;
+  videoClassName?: string;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isMuted, setIsMuted] = useState(true);
@@ -46,7 +48,7 @@ export default function CaseStudyVideo({
         playsInline
         preload="metadata"
         aria-label={ariaLabel}
-        className="w-full h-[320px] md:h-[420px] object-cover"
+        className={videoClassName}
       >
         <source src={video} type="video/mp4" />
         Your browser does not support the video tag.

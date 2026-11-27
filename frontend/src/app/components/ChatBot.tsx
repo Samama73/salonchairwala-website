@@ -48,7 +48,7 @@ export default function ChatBot() {
         ...prev,
         {
           role: 'assistant',
-          text: 'Abhi thoda technical issue aa raha hai. Seedha WhatsApp pe baat karein: https://wa.me/919145097466',
+          text: 'Abhi thoda technical issue aa raha hai. Seedha WhatsApp pe baat karein: https://wa.me/919403890310',
         },
       ]);
     } finally {

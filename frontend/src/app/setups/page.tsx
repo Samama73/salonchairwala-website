@@ -226,7 +226,7 @@ export default function SetupsPage() {
 
             <div className="mt-8 flex items-center justify-center gap-4 flex-wrap">
               <a
-                href="https://wa.me/919145097466?text=Hi%2C%20I%20want%20a%20custom%20salon%20setup"
+                href="https://wa.me/919403890310?text=Hi%2C%20I%20want%20a%20custom%20salon%20setup"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
@@ -248,7 +248,7 @@ export default function SetupsPage() {
                 WhatsApp for Custom Setup
               </a>
               <a
-                href="tel:+919145097466"
+                href="tel:+919403890310"
                 onClick={() => {
                   try {
                     sendGAEvent("select_item", {

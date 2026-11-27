@@ -89,7 +89,7 @@ export default function ReturnRefundPolicyPage() {
             Chair Wala)
           </li>
           <li>
-            <strong>WhatsApp/Phone:</strong> 91450 97466
+            <strong>WhatsApp/Phone:</strong> 94038 90310
           </li>
           <li>
             <strong>Email:</strong> redwalenterprises@gmail.com

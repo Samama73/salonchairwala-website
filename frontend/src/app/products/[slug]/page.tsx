@@ -72,7 +72,7 @@ export default async function ProductPage({
     },
     offers: {
       "@type": "Offer",
-      url: `${SITE_URL}/products/${slug}`,
+      url: `${SITE_URL}/products/${slug}/`,
       priceCurrency: "INR",
       price: product.price,
       availability: "https://schema.org/InStock",
@@ -120,7 +120,7 @@ export default async function ProductPage({
           )}
 
           <a
-            href={`https://wa.me/919145097466?text=${encodeURIComponent(
+            href={`https://wa.me/919403890310?text=${encodeURIComponent(
               `Hi, I'm interested in ${product.name} (₹${product.price})`
             )}`}
             className="inline-block bg-black text-white px-6 py-3 rounded-lg font-medium"

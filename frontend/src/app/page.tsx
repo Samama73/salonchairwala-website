@@ -58,8 +58,10 @@ export default function Home() {
           <div className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-3 md:gap-4">
             {[
               { href: "/salon-furniture-hyderabad", label: "Salon Furniture in Hyderabad" },
+              { href: "/salon-furniture-mumbai", label: "Salon Furniture in Mumbai" },
               { href: "/salon-furniture-bangalore", label: "Salon Furniture in Bangalore" },
               { href: "/salon-furniture-kerala", label: "Salon Furniture in Kerala" },
+              { href: "/salon-furniture-pune", label: "Salon Furniture in Pune" },
             ].map((city) => (
               <Link
                 key={city.href}

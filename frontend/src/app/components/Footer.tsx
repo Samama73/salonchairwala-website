@@ -64,11 +64,11 @@ export default function Footer() {
             </p>
 
             <p className="text-gray-400 mt-4">
-              📞 +91 91450 97466
+              📞 +91 94038 90310
             </p>
 
             <p className="text-gray-400">
-              ✉️ support@salonchairwala.com
+              ✉️ redwalenterprises@gmail.com
             </p>
           </div>
 
@@ -101,6 +101,10 @@ export default function Footer() {
           <span className="text-gray-500 uppercase tracking-wide text-xs mr-1">
             We Deliver To:
           </span>
+          <Link href="/salon-furniture-mumbai" className="hover:text-white hover:underline">
+            Salon Furniture in Mumbai
+          </Link>
+          <span className="text-gray-700">|</span>
           <Link href="/salon-furniture-bangalore" className="hover:text-white hover:underline">
             Salon Furniture in Bangalore
           </Link>
@@ -111,6 +115,10 @@ export default function Footer() {
           <span className="text-gray-700">|</span>
           <Link href="/salon-furniture-kerala" className="hover:text-white hover:underline">
             Salon Furniture in Kerala
+          </Link>
+          <span className="text-gray-700">|</span>
+          <Link href="/salon-furniture-pune" className="hover:text-white hover:underline">
+            Salon Furniture in Pune
           </Link>
         </div>
 

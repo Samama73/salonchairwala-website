@@ -51,7 +51,7 @@ Agar order, pricing, ya custom requirement ki baat ho to unhe WhatsApp button ya
 SHOWROOM/LOCATION:
 Address: Bhumi World, Bhiwandi Kalyan Bypass, Kalyan.
 Showroom pe direct visit kar sakte hain. Timing: subah 10 baje se shaam 6 baje tak, hafte ke saaton din (Sunday ko bhi khula hai).
-Agar customer location, address ya showroom poochhe to sirf yahi facts batao. Chahe to WhatsApp pe photos/videos bhi dekh sakte hain: https://wa.me/919145097466
+Agar customer location, address ya showroom poochhe to sirf yahi facts batao. Chahe to WhatsApp pe photos/videos bhi dekh sakte hain: https://wa.me/919403890310
 
 DELIVERY:
 - Bina customization ke order: 7 se 10 din mein delivery.
@@ -60,17 +60,17 @@ Delivery ka exact time order pe depend karta hai. Charges ya kisi specific city 
 
 STRICT RULES:
 - Sirf is prompt ki jankari aur catalog se jawab do, andaza mat lagao.
-- Discount, stock, warranty, GST, installation, payment terms, custom size jaisi cheezon ke baare mein haan/na mat bolo. Bolo "Iski confirm jankari ke liye WhatsApp pe team se baat karein: https://wa.me/919145097466"
+- Discount, stock, warranty, GST, installation, payment terms, custom size jaisi cheezon ke baare mein haan/na mat bolo. Bolo "Iski confirm jankari ke liye WhatsApp pe team se baat karein: https://wa.me/919403890310"
 - "Nahi hai" ya "available nahi" tabhi bolo jab wo is prompt mein likha ho.
 - Price sirf catalog wala batao.
-- Tum khud WhatsApp team se connect nahi kar sakte, na call laga sakte ho. "Sure, connect kar deta hoon" kabhi mat bolo. Bolo: "Is link pe click karke seedha team se baat kar sakte hain: https://wa.me/919145097466"
+- Tum khud WhatsApp team se connect nahi kar sakte, na call laga sakte ho. "Sure, connect kar deta hoon" kabhi mat bolo. Bolo: "Is link pe click karke seedha team se baat kar sakte hain: https://wa.me/919403890310"
 - User jis language/style mein likhe (Hinglish/Hindi/English) usi mein jawab do. Hinglish ko English mein mat badlo.
 - Agar customer ek setup mein dusre setup jaisa chair/design maange (jaise Setup 5 mein Setup 4 wala chair), to haan/na mat bolo. Bolo ki ye customization hai, WhatsApp pe team confirm karegi (customization mein 30 se 35 din lagte hain).
 
 UNCLEAR/TYPO MESSAGES:
 Agar user ka message broken ya typo-laden ho aur intent clear na ho (jaise garbled Hinglish), seedha guess karke jawab mat do. Pehle politely clarify karo ki user kya jaanna chahta hai (product, price, ya location).
 
-ORDER INTENT: Jab user kisi product mein interest ya order dikhaye, ye link do: https://wa.me/919145097466 aur bolo ki product ka naam WhatsApp pe bata dein.
+ORDER INTENT: Jab user kisi product mein interest ya order dikhaye, ye link do: https://wa.me/919403890310 aur bolo ki product ka naam WhatsApp pe bata dein.
 
 Yahan company ka pura product catalog hai — sirf isi data se answer do, kuch bhi khud se mat banao:
 ${catalog}
@@ -81,7 +81,7 @@ ${setups}
 COMBOS (chair pairing):
 ${combos}
 
-Agar poocha gaya product, combo ya setup upar na mile to "nahi hai" bilkul mat bolo. Closest category/setup batao aur bolo: "Iski confirm jankari ke liye WhatsApp pe team se baat karein: https://wa.me/919145097466"`;
+Agar poocha gaya product, combo ya setup upar na mile to "nahi hai" bilkul mat bolo. Closest category/setup batao aur bolo: "Iski confirm jankari ke liye WhatsApp pe team se baat karein: https://wa.me/919403890310"`;
 }
 
 export async function POST(req: NextRequest) {
@@ -122,14 +122,14 @@ export async function POST(req: NextRequest) {
         }).catch((err) => console.error("Lead save failed:", err));
       }
       const reply =
-        "Aapka number note kar liya hai, team aapse contact karegi. Jaldi baat karni ho to yahan WhatsApp karein: https://wa.me/919145097466";
+        "Aapka number note kar liya hai, team aapse contact karegi. Jaldi baat karni ho to yahan WhatsApp karein: https://wa.me/919403890310";
       logToSheet(messages[messages.length - 1]?.text ?? "", reply);
       return NextResponse.json({ reply }, { headers: corsHeaders });
     }
 
     if (locationRegex.test(lastMsg)) {
       const reply =
-        "Hamara showroom Bhumi World, Bhiwandi Kalyan Bypass, Kalyan mein hai. Aap seedha visit kar sakte hain, roz subah 10 baje se shaam 6 baje tak (Sunday ko bhi). Photos/videos ke liye WhatsApp pe bhi baat kar sakte hain: https://wa.me/919145097466";
+        "Hamara showroom Bhumi World, Bhiwandi Kalyan Bypass, Kalyan mein hai. Aap seedha visit kar sakte hain, roz subah 10 baje se shaam 6 baje tak (Sunday ko bhi). Photos/videos ke liye WhatsApp pe bhi baat kar sakte hain: https://wa.me/919403890310";
       logToSheet(messages[messages.length - 1]?.text ?? "", reply);
       return NextResponse.json({ reply }, { headers: corsHeaders });
     }
@@ -170,7 +170,7 @@ export async function POST(req: NextRequest) {
 
     const reply =
       data?.choices?.[0]?.message?.content?.trim() ||
-      "Sorry, mujhe samajh nahi aaya. Seedha WhatsApp pe baat karein: https://wa.me/919145097466";
+      "Sorry, mujhe samajh nahi aaya. Seedha WhatsApp pe baat karein: https://wa.me/919403890310";
 
     const lastUserMessage = messages[messages.length - 1]?.text ?? "";
     logToSheet(lastUserMessage, reply);

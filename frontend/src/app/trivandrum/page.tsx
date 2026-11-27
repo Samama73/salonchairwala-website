@@ -45,7 +45,7 @@ const trivandrumFaqs = [
   },
 ];
 
-const WHATSAPP_NUMBER = "919145097466";
+const WHATSAPP_NUMBER = "919403890310";
 const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hi, I'm looking for salon furniture in Thiruvananthapuram. Please share details and pricing."
 )}`;

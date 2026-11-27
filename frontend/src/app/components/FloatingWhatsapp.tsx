@@ -14,7 +14,7 @@ declare global {
 const GOOGLE_SHEET_URL =
   "https://script.google.com/macros/s/AKfycbyS8F_JBfYgIGzpAI39KaV8rkfBBdcDWjMur-VEeGRxoBMF2FOMzYObIk-wXOnFMeXQmA/exec";
 
-const WHATSAPP_NUMBER = "919145097466";
+const WHATSAPP_NUMBER = "919403890310";
 
 export default function FloatingWhatsapp() {
   const { isOpen, openPopup, closePopup } = useWhatsappPopup();

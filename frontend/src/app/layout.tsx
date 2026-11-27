@@ -83,7 +83,7 @@ export default function RootLayout({
             t.src=v;s=b.getElementsByTagName(e)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1361848775118487');
+            fbq('init', '747381911460735');
             fbq('track', 'PageView');
           `}
         </Script>
@@ -94,7 +94,7 @@ export default function RootLayout({
             width="1"
             style={{ display: "none" }}
             alt=""
-            src="https://www.facebook.com/tr?id=1361848775118487&ev=PageView&noscript=1"
+            src="https://www.facebook.com/tr?id=747381911460735&ev=PageView&noscript=1"
           />
         </noscript>
         {/* End Meta Pixel Code */}
@@ -110,3 +110,4 @@ export default function RootLayout({
     </html>
   );
 }
+
