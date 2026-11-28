@@ -72,6 +72,29 @@ export default function RootLayout({
             gtag('config', 'G-31V2J2933J');
           `}
         </Script>
+
+        <Script id="whatsapp-click-tracking" strategy="afterInteractive">
+          {`
+            document.addEventListener('click', function (e) {
+              var link = e.target.closest && e.target.closest('a');
+              if (!link || !link.href) return;
+              if (
+                link.href.indexOf('wa.me') === -1 &&
+                link.href.indexOf('api.whatsapp.com') === -1 &&
+                link.href.indexOf('web.whatsapp.com') === -1
+              ) return;
+              if (window.gtag) {
+                window.gtag('event', 'whatsapp_click', {
+                  event_category: 'Engagement',
+                  event_label: 'WhatsApp Link',
+                  page_path: window.location.pathname,
+                  link_url: link.href,
+                  transport_type: 'beacon'
+                });
+              }
+            }, true);
+          `}
+        </Script>
         {/* Meta Pixel Code */}
         <Script id="meta-pixel" strategy="afterInteractive">
           {`
@@ -110,4 +133,4 @@ export default function RootLayout({
     </html>
   );
 }
-
+ 
