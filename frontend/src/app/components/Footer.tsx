@@ -1,20 +1,62 @@
 import Link from "next/link";
 
+// 🎄 Christmas ON/OFF switch. Christmas ke baad bas false kar dena.
+const CHRISTMAS = true;
+const IMG = "/christmas/categories";
+
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-black text-white py-16 relative">
-      <div className="absolute top-0 left-0 right-0 h-1.5 flex">
-        <div className="flex-1 bg-[#FF9933]" />
-        <div className="flex-1 bg-white" />
-        <div className="flex-1 bg-[#138808]" />
+    <footer
+      id="contact"
+      className={`text-white relative ${
+        CHRISTMAS
+          ? "overflow-hidden bg-[#0f3d22] pt-24 pb-44 md:pt-28 md:pb-52 [&_.text-gray-400]:text-[#F3E6C8] [&_.text-gray-500]:text-[#E8D9B0] [&_.text-gray-700]:text-[#D4AF37]/60 [&_.border-gray-800]:border-[#D4AF37]/30"
+          : "bg-black py-16"
+      }`}
+    >
+      <div className="absolute top-0 left-0 right-0 z-[4] h-1.5 flex">
+        <div className={`flex-1 ${CHRISTMAS ? "bg-[#9B1C1C]" : "bg-[#FF9933]"}`} />
+        <div className={`flex-1 ${CHRISTMAS ? "bg-[#D4AF37]" : "bg-white"}`} />
+        <div className={`flex-1 ${CHRISTMAS ? "bg-[#14532D]" : "bg-[#138808]"}`} />
       </div>
-      <div className="max-w-7xl mx-auto px-6">
+
+      {CHRISTMAS && (
+        <>
+          {/* Halka gold glow */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0"
+            style={{ background: "radial-gradient(60% 45% at 50% 0%, rgba(212,175,55,0.12), transparent 70%)" }}
+          />
+
+          {/* Upar se latakti snow edge (Pan-India section se melt) */}
+          <svg aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 top-1.5 z-[3] h-8 w-full md:h-12">
+            <path
+              d="M0 0H1440V28C1380 52 1320 20 1260 36S1140 56 1080 30 960 14 900 34 780 58 720 32 600 12 540 34 420 56 360 30 240 16 180 36 60 52 0 28Z"
+              fill="#FFF6E5"
+            />
+          </svg>
+
+          {/* Garlands (upar ke corners, sirf md+) */}
+          <img src={`${IMG}/garland-left.png`} alt="" aria-hidden="true" className="pointer-events-none absolute left-0 top-1.5 z-[5] hidden w-[26%] select-none md:block" />
+          <img src={`${IMG}/garland-right.png`} alt="" aria-hidden="true" className="pointer-events-none absolute right-0 top-1.5 z-[5] hidden w-[26%] select-none md:block" />
+
+          {/* Snow (neeche) */}
+          <img src={`${IMG}/snow.png`} alt="" aria-hidden="true" className="pointer-events-none absolute bottom-0 left-0 z-[1] w-full select-none" />
+
+          {/* Gifts (neeche ke corners) */}
+          <img src={`${IMG}/gifts-left.png`} alt="" aria-hidden="true" className="pointer-events-none absolute bottom-0 left-0 z-[2] w-[28%] select-none md:w-[20%]" />
+          <img src={`${IMG}/gifts-right.png`} alt="" aria-hidden="true" className="pointer-events-none absolute bottom-0 right-0 z-[2] w-[28%] select-none md:w-[19.8%]" />
+        </>
+      )}
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6">
 
         <div className="grid md:grid-cols-3 gap-10">
 
           {/* Company Info */}
           <div>
-            <h2 className="text-3xl font-bold tracking-tight">
+            <h2 className={`text-3xl font-bold tracking-tight ${CHRISTMAS ? "text-[#F5D98A]" : ""}`}>
               Salon Chair Wala
             </h2>
 
@@ -31,7 +73,7 @@ export default function Footer() {
 
           {/* Leadership */}
           <div>
-            <h3 className="text-xl font-semibold mb-4">
+            <h3 className={`text-xl font-semibold mb-4 ${CHRISTMAS ? "text-[#F5D98A]" : ""}`}>
               Leadership
             </h3>
 
@@ -51,7 +93,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-xl font-semibold mb-4">
+            <h3 className={`text-xl font-semibold mb-4 ${CHRISTMAS ? "text-[#F5D98A]" : ""}`}>
               Contact Information
             </h3>
 
@@ -121,6 +163,14 @@ export default function Footer() {
             Salon Furniture in Pune
           </Link>
         </div>
+
+        {CHRISTMAS && (
+          <div className="mt-8 flex items-center justify-center gap-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#F5D98A]">
+            <span aria-hidden="true">✦</span>
+            Merry Christmas &amp; Happy New Year
+            <span aria-hidden="true">✦</span>
+          </div>
+        )}
 
         {/* Bottom */}
         <div className="mt-6 pt-6 text-center text-gray-500 text-sm">

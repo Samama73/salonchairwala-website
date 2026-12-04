@@ -22,3 +22,50 @@ body {
  .font-elegant {
    font-family: var(--font-playfair), serif;
  }
+
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.15), 0 0 6px rgba(255, 255, 255, 0.8);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+@keyframes snowfall {
+  0%   { transform: translate3d(0, -12px, 0); }
+  50%  { transform: translate3d(24px, 50vh, 0); }
+  100% { transform: translate3d(-12px, 110vh, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowflake { animation: none; display: none; }
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+.xmas-bulb {
+  width: 10px; height: 14px; border-radius: 50% 50% 45% 45%;
+  background: currentColor; box-shadow: 0 0 10px currentColor;
+  animation: xmas-twinkle 1.8s ease-in-out infinite;
+}
+@keyframes xmas-shine {
+  0% { transform: translateX(-120%) skewX(-20deg); }
+  60%, 100% { transform: translateX(300%) skewX(-20deg); }
+}
+.xmas-shine { position: relative; overflow: hidden; }
+.xmas-shine::after {
+  content: ""; position: absolute; inset: 0; width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+  animation: xmas-shine 3.2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb, .xmas-shine::after { animation: none; }
+}
+.xmas-star { animation: xmas-twinkle 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .xmas-star { animation: none; }
+}

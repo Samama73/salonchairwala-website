@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 
-const BANNER_SRC = "/setups/s1.jpeg";
+const BANNER_SRC = "/setups/s1.webp";
 const WHATSAPP = "919403890310";
 const ZOOM = 1.1; // product kitna bada ho (1.1 = 10% zyada)
 

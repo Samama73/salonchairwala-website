@@ -10,6 +10,7 @@ import { allProducts } from "@/lib/productData";
 import ShareButton from "@/app/components/ShareButton";
 
 // 👉 Home page pe sirf itne products dikhenge, baaki /categories page pe milenge
+const CHRISTMAS = true;
 const HOMEPAGE_PRODUCT_LIMIT = 8;
 
 // 👇 BOSS APPROVED: Fixed Accessories List (Direct Image Path Control)
@@ -36,6 +37,77 @@ const ACCESSORIES = [
     image: "/products/hstreamer.webp", // 👈 apna path yahan daalo
   },
 ];
+
+function CardSnowCap() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 240 24"
+      preserveAspectRatio="none"
+      className="pointer-events-none absolute inset-x-0 top-0 z-10 h-4 w-full"
+    >
+      <path
+        d="M0 0H240V12C226 20 212 8 196 14C180 21 164 8 148 14C132 21 116 8 100 14C84 21 68 8 52 14C36 21 20 8 0 14Z"
+        fill="#FFFFFF"
+        stroke="#e8decb"
+        strokeWidth="1"
+      />
+    </svg>
+  );
+}
+
+function CardHat() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 72 60"
+      className="pointer-events-none absolute left-1 top-1 z-10 h-9 w-10 -rotate-12 drop-shadow sm:h-11 sm:w-12"
+    >
+      <path d="M14 38C18 14 40 6 58 18C64 22 66 30 64 36C57 26 45 22 36 38H14Z" fill="#b91c1c" />
+      <path d="M24 38C28 20 44 13 58 18C47 18 37 24 33 38H24Z" fill="#82181A" opacity="0.55" />
+      <circle cx="63" cy="36" r="6.5" fill="#FFFFFF" stroke="#e5dccb" strokeWidth="1.2" />
+      <path
+        d="M8 38C14 34 22 35 28 37C34 35 40 35 45 38C45 43 40 46 34 45C27 46 20 45 14 45C9 45 7 42 8 38Z"
+        fill="#FFFFFF"
+        stroke="#e5dccb"
+        strokeWidth="1.2"
+      />
+    </svg>
+  );
+}
+
+function Holly() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 48 28" className="h-5 w-9 sm:h-6 sm:w-11">
+      <path d="M24 14C18 4 6 4 2 12c6 6 16 5 22 2z" fill="#166534" />
+      <path d="M24 14C30 4 42 4 46 12c-6 6-16 5-22 2z" fill="#15803d" />
+      <circle cx="21" cy="17" r="3.2" fill="#b91c1c" />
+      <circle cx="27" cy="17" r="3.2" fill="#b91c1c" />
+      <circle cx="24" cy="21" r="3.2" fill="#dc2626" />
+    </svg>
+  );
+}
+
+function CandyCane({ flip = false }: { flip?: boolean }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 28 52" className={`h-10 w-5 ${flip ? "-scale-x-100" : ""}`}>
+      <path d="M7 50V16a8 8 0 0 1 16 0" fill="none" stroke="#e5dccb" strokeWidth="8" strokeLinecap="round" />
+      <path d="M7 50V16a8 8 0 0 1 16 0" fill="none" stroke="#ffffff" strokeWidth="6" strokeLinecap="round" />
+      <path d="M7 50V16a8 8 0 0 1 16 0" fill="none" stroke="#b91c1c" strokeWidth="6" strokeDasharray="5 5" />
+    </svg>
+  );
+}
+
+function Gift({ color = "#9B1C1C" }: { color?: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 40 40" className="h-9 w-9 drop-shadow">
+      <rect x="4" y="16" width="32" height="20" rx="2" fill={color} />
+      <rect x="2" y="11" width="36" height="8" rx="2" fill={color} />
+      <rect x="18" y="11" width="4" height="25" fill="#D4AF37" />
+      <path d="M20 11C14 2 6 5 9 10c2 3 8 2 11 1zM20 11c6-9 14-6 11-1-2 3-8 2-11 1z" fill="#D4AF37" />
+    </svg>
+  );
+}
 
 export default function FeaturedProducts() {
   const { cart, addToCart, removeFromCart } = useCart();
@@ -69,14 +141,86 @@ export default function FeaturedProducts() {
   return (
     <section
       id="products"
-      className="py-28 bg-[#FEFCF7] overflow-hidden relative"
+      className={`pt-28 pb-12 overflow-hidden relative ${CHRISTMAS ? "bg-[#FDFAF6]" : "bg-[#FEFCF7]"}`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+
+      {CHRISTMAS && (
+        <>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(45% 30% at 8% 20%, rgba(155,28,28,0.07), transparent 70%)," +
+                "radial-gradient(45% 30% at 92% 60%, rgba(20,83,45,0.08), transparent 70%)",
+            }}
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 h-2.5 border-y border-[#D4AF37]/50"
+            style={{
+              background:
+                "radial-gradient(circle, #9B1C1C 2.5px, transparent 3px) 0 50% / 36px 100% repeat-x, linear-gradient(#14532D, #166534)",
+            }}
+          />
+          {/* Hanging ornaments (left) */}
+          <svg aria-hidden="true" viewBox="0 0 120 150" className="pointer-events-none absolute left-2 top-0 hidden w-24 sm:block md:left-10 md:w-32">
+            <line x1="25" y1="0" x2="25" y2="40" stroke="#b8923f" strokeWidth="1" />
+            <polygon points="25,42 29,52 40,53 32,60 34,71 25,65 16,71 18,60 10,53 21,52" fill="#D4AF37" />
+            <line x1="70" y1="0" x2="70" y2="82" stroke="#b8923f" strokeWidth="1" />
+            <rect x="66" y="80" width="8" height="5" rx="1" fill="#d4a65a" />
+            <circle cx="70" cy="100" r="15" fill="#14532D" />
+            <circle cx="65" cy="94" r="3.5" fill="#fff" opacity="0.45" />
+            <line x1="105" y1="0" x2="105" y2="56" stroke="#b8923f" strokeWidth="1" />
+            <rect x="101" y="54" width="8" height="5" rx="1" fill="#d4a65a" />
+            <circle cx="105" cy="68" r="10" fill="#9B1C1C" />
+            <circle cx="101" cy="64" r="2.5" fill="#fff" opacity="0.5" />
+          </svg>
+          {/* Hanging ornaments (right, mirror) */}
+          <svg aria-hidden="true" viewBox="0 0 120 150" className="pointer-events-none absolute right-2 top-0 hidden w-24 -scale-x-100 sm:block md:right-10 md:w-32">
+            <line x1="25" y1="0" x2="25" y2="40" stroke="#b8923f" strokeWidth="1" />
+            <polygon points="25,42 29,52 40,53 32,60 34,71 25,65 16,71 18,60 10,53 21,52" fill="#D4AF37" />
+            <line x1="70" y1="0" x2="70" y2="82" stroke="#b8923f" strokeWidth="1" />
+            <rect x="66" y="80" width="8" height="5" rx="1" fill="#d4a65a" />
+            <circle cx="70" cy="100" r="15" fill="#9B1C1C" />
+            <circle cx="65" cy="94" r="3.5" fill="#fff" opacity="0.45" />
+            <line x1="105" y1="0" x2="105" y2="56" stroke="#b8923f" strokeWidth="1" />
+            <rect x="101" y="54" width="8" height="5" rx="1" fill="#d4a65a" />
+            <circle cx="105" cy="68" r="10" fill="#14532D" />
+            <circle cx="101" cy="64" r="2.5" fill="#fff" opacity="0.5" />
+          </svg>
+        </>
+      )}
+
+      {CHRISTMAS && (
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden sm:block">
+          {[
+            [14, 18, 14, 0], [86, 20, 12, 0.3],
+            [6, 45, 12, 0.9], [94, 50, 14, 1.5],
+            [20, 72, 10, 0.4], [80, 78, 12, 1],
+          ].map(([l, t, s, d], i) => (
+            <svg
+              key={i}
+              viewBox="0 0 24 24"
+              width={s}
+              height={s}
+              className="xmas-star absolute"
+              style={{ left: `${l}%`, top: `${t}%`, animationDelay: `${d}s` }}
+            >
+              <path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#D4AF37" />
+            </svg>
+          ))}
+        </div>
+      )}
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
 
         {/* HEADER */}
         <div className="text-center mb-10 sm:mb-16">
-          <p className="font-semibold uppercase tracking-[0.35em] text-xs text-[#82181A]">
+          <p className={`flex items-center justify-center gap-3 font-semibold uppercase tracking-[0.35em] text-xs ${CHRISTMAS ? "text-[#14532D]" : "text-[#82181A]"}`}>
+            {CHRISTMAS && <Holly />}
             Featured Collection
+            {CHRISTMAS && <Holly />}
           </p>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mt-3 sm:mt-4 tracking-tight text-[#82181A] font-elegant">
@@ -86,12 +230,29 @@ export default function FeaturedProducts() {
           <p className="text-gray-500 mt-4 sm:mt-5 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
             Explore our premium salon chairs designed for ergonomic comfort, durability, and long-term professional usage.
           </p>
+          {CHRISTMAS && (
+            <>
+              <div aria-hidden="true" className="mt-6 flex items-center justify-center gap-3">
+                <CandyCane />
+                <div
+                  className="h-2 w-40 rounded-full border border-[#D4AF37]/60"
+                  style={{ background: "repeating-linear-gradient(45deg,#9B1C1C 0 8px,#ffffff 8px 16px)" }}
+                />
+                <CandyCane flip />
+              </div>
+              <div className="mt-5">
+                <span className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/70 bg-white px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#14532D] shadow-sm sm:text-xs">
+                  🎄 Christmas Special · Festive Season Setups
+                </span>
+              </div>
+            </>
+          )}
         </div>
 
         {/* GRID */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-9">
 
-          {homepageProducts.map((product) => {
+          {homepageProducts.map((product, idx) => {
             const cartItem = cart.find((item: any) => item.name === product.name);
 
             return (
@@ -104,12 +265,20 @@ export default function FeaturedProducts() {
                   });
                   setSelectedProduct(product);
                 }}
-                className="group relative cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-[0_8px_25px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_rgba(0,0,0,0.12)] hover:border-red-900/30 transition-all duration-300 ease-out hover:-translate-y-3 flex flex-col h-full"
+                className={`group relative cursor-pointer rounded-2xl overflow-hidden bg-white border shadow-[0_8px_25px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_rgba(0,0,0,0.12)] transition-all duration-300 ease-out hover:-translate-y-3 flex flex-col h-full ${
+                  CHRISTMAS ? "border-[#D4AF37]/50 hover:ring-2 hover:ring-[#D4AF37]/40" : "border-gray-100 hover:border-red-900/30"
+                }`}
               >
                 {/* Red subtle glow overlay */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-gradient-to-br from-red-900/[0.04] via-transparent to-transparent pointer-events-none" />
 
                 {/* IMAGE CONTAINER */}
+                {CHRISTMAS && (
+                  <>
+                    <CardSnowCap />
+                    {idx % 2 === 0 && <CardHat />}
+                  </>
+                )}
                 <div className="relative h-44 sm:h-64 lg:h-80 flex items-center justify-center bg-gradient-to-br from-gray-50 via-white to-gray-100 overflow-hidden p-3 sm:p-4 border-b border-gray-50">
                   {product.dispatch && (
                     <div className="absolute top-2 right-2 sm:top-4 sm:right-4 z-10 flex items-center gap-1 rounded-full bg-gradient-to-r from-red-900 to-red-800 px-2 py-1 sm:px-3 sm:py-1 text-[8px] sm:text-[10px] font-semibold tracking-wide text-white shadow-md">
@@ -137,7 +306,7 @@ export default function FeaturedProducts() {
                     {product.description}
                   </p>
 
-                  <p className="mt-2 sm:mt-3 text-base sm:text-xl font-extrabold text-gray-900 tracking-tight">
+                  <p className={`mt-2 sm:mt-3 text-base sm:text-xl font-extrabold ${CHRISTMAS ? "text-[#14532D]" : "text-gray-900"} tracking-tight`}>
                     ₹{product.price.toLocaleString("en-IN")}
                   </p>
 
@@ -166,7 +335,7 @@ export default function FeaturedProducts() {
                   ) : (
                     <button
                       onClick={() => handleFeaturedAddToCart(product)}
-                      className="mt-3 sm:mt-6 inline-flex w-full items-center justify-center rounded-lg sm:rounded-xl bg-gradient-to-r from-red-900 to-red-800 px-3 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:shadow-red-900/30 active:scale-[0.98]"
+                      className={`mt-3 sm:mt-6 inline-flex w-full items-center justify-center rounded-lg sm:rounded-xl bg-gradient-to-r from-red-900 to-red-800 px-3 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:shadow-red-900/30 active:scale-[0.98]${CHRISTMAS ? " xmas-shine border border-[#D4AF37]/70" : ""}`}
                     > 
                       Add to Cart
                     </button>
@@ -181,16 +350,20 @@ export default function FeaturedProducts() {
         </div>
 
         {/* 👉 EXPLORE ALL CATEGORIES CTA */}
-        <div className="flex justify-center mt-12 sm:mt-16">
+        <div className="flex items-center justify-center gap-4 mt-12 sm:mt-16">
+          {CHRISTMAS && <span className="hidden sm:block"><Gift /></span>}
           <Link
             href="/categories"
-            className="inline-flex items-center gap-2 rounded-full border-2 border-red-900 text-red-900 px-8 py-3.5 font-semibold text-sm sm:text-base hover:bg-red-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-lg active:scale-95"
+            className={`inline-flex items-center gap-2 rounded-full border-2 ${
+              CHRISTMAS ? "xmas-shine border-[#D4AF37] bg-white text-[#9B1C1C]" : "border-red-900 text-red-900"
+            } px-8 py-3.5 font-semibold text-sm sm:text-base hover:bg-red-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-lg active:scale-95`}
           >
             Explore All Categories
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-4 h-4">
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>
           </Link>
+          {CHRISTMAS && <span className="hidden sm:block"><Gift color="#14532D" /></span>}
         </div>
       </div>
 
@@ -297,7 +470,7 @@ export default function FeaturedProducts() {
             <div className="p-6 bg-white border-t border-gray-100 shadow-[0_-10px_30px_rgba(0,0,0,0.02)]">
               <button 
                 onClick={() => setIsDrawerOpen(false)}
-                className="w-full bg-gray-950 text-white py-4 rounded-xl font-bold text-sm tracking-widest uppercase hover:bg-red-900 transition-all duration-300 shadow-md active:scale-[0.99]"
+                className={`w-full ${CHRISTMAS ? "bg-[#14532D]" : "bg-gray-950"} text-white py-4 rounded-xl font-bold text-sm tracking-widest uppercase hover:bg-red-900 transition-all duration-300 shadow-md active:scale-[0.99]`}
               >
                 Continue Shopping
               </button>
@@ -314,7 +487,7 @@ export default function FeaturedProducts() {
           onClick={() => setSelectedProduct(null)}
         >
           <div
-            className="bg-white rounded-3xl max-w-md w-full p-6 relative animate-modal"
+            className={`bg-white rounded-3xl max-w-md w-full p-6 relative animate-modal ${CHRISTMAS ? "border border-[#D4AF37]/60" : ""}`}
             onClick={(e) => e.stopPropagation()}
           >
             <button
@@ -334,7 +507,7 @@ export default function FeaturedProducts() {
               />
             </div>
 
-            <h3 className="text-2xl font-bold text-center mb-3">{selectedProduct.name}</h3>
+            <h3 className={`text-2xl font-bold text-center mb-3 ${CHRISTMAS ? "text-[#14532D]" : ""}`}>{selectedProduct.name}</h3>
 
             <p className="text-gray-600 text-center leading-relaxed text-sm">
               {selectedProduct.description}

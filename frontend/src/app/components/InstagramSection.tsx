@@ -2,6 +2,9 @@
 
 import { useRef, useState } from "react";
 
+// 🎄 Christmas ON/OFF switch. Christmas ke baad bas false kar dena.
+const CHRISTMAS = true;
+
 const reels = [
   {
     video: "/instagram/insta1.mp4",
@@ -17,35 +20,74 @@ const reels = [
   },
 ];
 
+// [left, center, right]: side cards peeche aur chhote, center aage aur bada
+const stack = [
+  "md:z-10 md:scale-90 md:translate-x-[10%] md:brightness-90",
+  "md:z-20 md:scale-110",
+  "md:z-10 md:scale-90 md:-translate-x-[10%] md:brightness-90",
+];
+
 export default function InstagramSection() {
   return (
-    <section className="py-16 md:py-24 bg-[#FEFCF7] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
+    <section
+        className={`overflow-hidden ${
+          CHRISTMAS
+            ? "relative bg-[#7f1015] pt-16 pb-28 md:pt-24 md:pb-36 xl:aspect-[1920/819] xl:py-0"
+            : "py-16 md:py-24 bg-[#FEFCF7]"
+        }`}
+      >
+        {CHRISTMAS && (
+          <img
+            src="/christmas/features/stage-bg.webp"
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-0 h-full w-full select-none object-cover object-bottom"
+          />
+        )}
+
+        {/* 🚩 Divider: hanging Christmas bunting flags */}
+        {CHRISTMAS && (
+          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 z-[5] select-none">
+            <div className="h-[3px] bg-gradient-to-r from-[#8a6a14] via-[#F6E27A] to-[#8a6a14]" />
+            <svg width="100%" height="34" className="block drop-shadow-[0_3px_3px_rgba(0,0,0,0.3)]">
+              <defs>
+                <pattern id="buntingFlags" width="180" height="34" patternUnits="userSpaceOnUse">
+                  <path d="M8 0H52L30 30Z" fill="#14532D" stroke="#D4AF37" strokeWidth="1.2" />
+                  <path d="M68 0H112L90 30Z" fill="#D4AF37" />
+                  <path d="M128 0H172L150 30Z" fill="#F3F7FC" stroke="#D4AF37" strokeWidth="1.2" />
+                </pattern>
+              </defs>
+              <rect width="100%" height="34" fill="url(#buntingFlags)" />
+            </svg>
+          </div>
+        )}
+
+      <div className={`max-w-7xl mx-auto px-4 md:px-6 ${CHRISTMAS ? "relative z-10 xl:static" : ""}`}>
 
         {/* Heading */}
-        <div className="text-center mb-10 md:mb-14">
+        <div className={`text-center mb-10 md:mb-14 ${CHRISTMAS ? "xl:absolute xl:inset-x-0 xl:top-[8%] xl:z-10 xl:mb-0" : ""}`}>
 
-          <p className="text-red-900 font-semibold uppercase tracking-[0.3em] text-xs md:text-sm">
+          <p className={`font-semibold uppercase tracking-[0.3em] text-xs md:text-sm ${CHRISTMAS ? "text-[#D4AF37]" : "text-red-900"}`}>
             Follow Our Journey
           </p>
 
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mt-2 md:mt-3 font-elegant">
+          <h2 className={`text-3xl md:text-4xl lg:text-5xl font-bold mt-2 md:mt-3 font-elegant ${CHRISTMAS ? "text-white" : ""}`}>
             On Instagram
           </h2>
 
-          <p className="text-gray-500 mt-3 md:mt-4 max-w-2xl mx-auto text-sm md:text-base">
+          <p className={`mt-3 md:mt-4 max-w-2xl mx-auto text-sm md:text-base ${CHRISTMAS ? "text-[#FFF6E5]" : "text-gray-500"}`}>
             Discover our latest salon furniture creations through cinematic showcases.
           </p>
 
         </div>
 
-        {/* Reels - HORIZONTAL SWIPE FOR MOBILE, GRID FOR LAPTOP */}
-        <div className="flex md:grid md:grid-cols-3 gap-4 md:gap-6 overflow-x-auto snap-x snap-mandatory pb-6 md:pb-0 hide-scrollbar">
+        {/* Reels - HORIZONTAL SWIPE FOR MOBILE, STACKED GRID FOR LAPTOP */}
+        <div className={`flex md:grid md:grid-cols-3 gap-4 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-6 md:pb-0 hide-scrollbar ${CHRISTMAS ? "xl:absolute xl:bottom-[22%] xl:left-[23%] xl:right-[23%] xl:z-10 xl:gap-[1.5vw] xl:overflow-visible xl:pb-0" : ""}`}>
 
           {reels.map((reel, index) => (
-            <div 
-              key={index} 
-              className="w-[85%] md:w-auto flex-shrink-0 snap-center md:snap-align-none"
+            <div
+              key={index}
+              className={`relative w-[85%] md:w-auto flex-shrink-0 snap-center md:snap-align-none md:transition-transform md:duration-500 ${stack[index]}`}
             >
               <InstagramCard
                 video={reel.video}
@@ -57,7 +99,7 @@ export default function InstagramSection() {
         </div>
 
         {/* Follow Button */}
-        <div className="text-center mt-10 md:mt-14">
+        <div className={`text-center mt-10 md:mt-14 ${CHRISTMAS ? "xl:absolute xl:inset-x-0 xl:bottom-[10%] xl:z-10 xl:mt-0" : ""}`}>
 
           <a
             href="https://www.instagram.com/salonchairwala?igsh=MWhkem5ja254NmRyMg=="
@@ -145,7 +187,7 @@ function InstagramCard({
         ref={videoRef}
         playsInline
         controls={isPlaying}
-        className="w-full h-[320px] md:h-[350px] object-cover"
+        className={`w-full h-[320px] md:h-[350px] object-cover ${CHRISTMAS ? "xl:h-[19vw]" : ""}`}
         onEnded={() => setIsPlaying(false)}
       >
         <source src={video} type="video/mp4" />
