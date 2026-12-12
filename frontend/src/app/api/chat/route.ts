@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { allProducts, comboSetups } from "@/lib/productData";
-import { COMPLETE_SETUPS } from "@/lib/setupsData";;
+import { COMPLETE_SETUPS } from "@/lib/setupsData";
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const MODEL = "openai/gpt-oss-20b";
@@ -8,16 +8,24 @@ const MODEL = "openai/gpt-oss-20b";
 const SHEET_WEBHOOK_URL = process.env.CHATBOT_SHEET_WEBHOOK_URL;
 const LEAD_SCRIPT_URL = process.env.LEAD_SCRIPT_URL;
 
-// CORS headers — GoDaddy (alag domain) se request accept karne ke liye
-const corsHeaders = {
-  "Access-Control-Allow-Origin": "*", // production mein isse apne exact domain se replace kar sakta hai, jaise "https://salonchairwala.com"
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
-};
+const ALLOWED_ORIGINS = [
+  "https://www.salonchairwala.com",
+  "https://salonchairwala.com",
+  "http://localhost:3000",
+];
 
-// Browser pehle ek OPTIONS request bhejta hai check karne ke liye — isko handle karna zaroori hai
-export async function OPTIONS() {
-  return new NextResponse(null, { status: 200, headers: corsHeaders });
+function getCorsHeaders(req: NextRequest) {
+  const origin = req.headers.get("origin") ?? "";
+  return {
+    "Access-Control-Allow-Origin": ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    Vary: "Origin",
+  };
+}
+
+export async function OPTIONS(req: NextRequest) {
+  return new NextResponse(null, { status: 200, headers: getCorsHeaders(req) });
 }
 
 function logToSheet(userMessage: string, botReply: string) {
@@ -85,6 +93,7 @@ Agar poocha gaya product, combo ya setup upar na mile to "nahi hai" bilkul mat b
 }
 
 export async function POST(req: NextRequest) {
+  const corsHeaders = getCorsHeaders(req);
   try {
     if (!OPENROUTER_API_KEY) {
       return NextResponse.json(
