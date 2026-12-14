@@ -28,6 +28,20 @@ export async function OPTIONS(req: NextRequest) {
   return new NextResponse(null, { status: 200, headers: getCorsHeaders(req) });
 }
 
+// Simple in-memory rate limit (ek Railway instance ke liye kaafi hai)
+const hits = new Map<string, { count: number; reset: number }>();
+function rateLimited(key: string, max: number, windowMs: number) {
+  const now = Date.now();
+  if (hits.size > 5000) hits.clear();
+  const rec = hits.get(key);
+  if (!rec || now > rec.reset) {
+    hits.set(key, { count: 1, reset: now + windowMs });
+    return false;
+  }
+  rec.count++;
+  return rec.count > max;
+}
+
 function logToSheet(userMessage: string, botReply: string) {
   if (!SHEET_WEBHOOK_URL) return;
 
@@ -95,6 +109,13 @@ Agar poocha gaya product, combo ya setup upar na mile to "nahi hai" bilkul mat b
 export async function POST(req: NextRequest) {
   const corsHeaders = getCorsHeaders(req);
   try {
+    const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
+    if (rateLimited(ip, 10, 60_000) || rateLimited("global", 300, 3_600_000)) {
+      return NextResponse.json(
+        { error: "Bahut zyada requests aa gayi hain, thodi der baad try karein ya WhatsApp pe baat karein." },
+        { status: 429, headers: corsHeaders }
+      );
+    }
     if (!OPENROUTER_API_KEY) {
       return NextResponse.json(
         { error: "Server config missing API KEY" },
@@ -102,7 +123,12 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const { messages } = await req.json();
+    const body = await req.json();
+    const rawMessages = Array.isArray(body?.messages) ? body.messages : [];
+    const messages = rawMessages.slice(-10).map((m: { role?: string; text?: unknown }) => ({
+      role: m?.role === "assistant" || m?.role === "model" ? "assistant" : "user",
+      text: String(m?.text ?? "").slice(0, 500),
+    }));
 
     if (!Array.isArray(messages) || messages.length === 0) {
       return NextResponse.json(
