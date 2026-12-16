@@ -3,6 +3,32 @@ import React, { useState, useRef, useEffect } from 'react';
 
 type Msg = { role: 'user' | 'assistant'; text: string };
 
+// Text ke andar ke http/https links ko clickable banata hai
+function linkify(text: string) {
+  const parts = text.split(/(https?:\/\/[^\s]+)/g);
+  return parts.map((part, i) => {
+    if (/^https?:\/\//.test(part)) {
+      const m = part.match(/^(.*?)([.,!?)]*)$/);
+      const url = m ? m[1] : part;
+      const trail = m ? m[2] : '';
+      return (
+        <React.Fragment key={i}>
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline font-medium break-all text-[#82181A]"
+          >
+            {url}
+          </a>
+          {trail}
+        </React.Fragment>
+      );
+    }
+    return part;
+  });
+}
+
 export default function ChatBot() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<Msg[]>([
@@ -120,7 +146,7 @@ export default function ChatBot() {
                       : 'bg-white border border-gray-100 text-gray-700 rounded-2xl rounded-tl-sm'
                   }`}
                 >
-                  {m.text}
+                  {m.role === 'assistant' ? linkify(m.text) : m.text}
                 </div>
               </div>
             ))}
