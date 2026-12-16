@@ -7,6 +7,7 @@ export const metadata = {
   title: "Terms & Conditions | Salon Chair Wala",
   description:
     "Terms and conditions for purchasing salon chairs and furniture from Salon Chair Wala (Redwal Furniture OPC Pvt Ltd).",
+  alternates: { canonical: "https://www.salonchairwala.com/return-refund-policy/terms-and-conditions/" },
 };
 
 export default function TermsAndConditionsPage() {

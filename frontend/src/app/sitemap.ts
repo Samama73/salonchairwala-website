@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/salon-furniture-bangalore/`, lastModified: LAST_UPDATED, priority: 0.9 },
     { url: `${baseUrl}/salon-furniture-hyderabad/`, lastModified: LAST_UPDATED, priority: 0.9 },
     { url: `${baseUrl}/salon-furniture-kerala/`, lastModified: LAST_UPDATED, priority: 0.9 },
-    { url: `${baseUrl}/salon-furniture-pune/`, lastModified: new Date(), priority: 0.9 },
+    { url: `${baseUrl}/salon-furniture-pune/`, lastModified: LAST_UPDATED, priority: 0.9 },
     { url: `${baseUrl}/kochi/`, lastModified: LAST_UPDATED, priority: 0.8 },
     { url: `${baseUrl}/trivandrum/`, lastModified: LAST_UPDATED, priority: 0.8 },
     { url: `${baseUrl}/thrissur/`, lastModified: LAST_UPDATED, priority: 0.8 },

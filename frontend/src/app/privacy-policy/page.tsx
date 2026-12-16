@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
     "Privacy Policy of Salon Chair Wala (Redwal Furniture OPC Pvt. Ltd.) — how we collect, use, and protect your information.",
+  alternates: { canonical: "https://www.salonchairwala.com/privacy-policy/" },
 };
 
 export default function PrivacyPolicyPage() {

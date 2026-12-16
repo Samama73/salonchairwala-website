@@ -8,6 +8,7 @@ export const metadata = {
   title: "Return & Refund Policy | Salon Chair Wala",
   description:
     "Return and refund policy for Salon Chair Wala (Redwal Furniture OPC Pvt Ltd) — damaged or defective parts replacement policy.",
+  alternates: { canonical: "https://www.salonchairwala.com/return-refund-policy/" },
 };
 
 export default function ReturnRefundPolicyPage() {

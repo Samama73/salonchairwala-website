@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Shipping Policy",
   description:
     "Shipping Policy of Salon Chair Wala — delivery timelines, charges, and coverage for salon furniture orders across India.",
+  alternates: { canonical: "https://www.salonchairwala.com/shipping-policy/" },
 };
 
 export default function ShippingPolicyPage() {
