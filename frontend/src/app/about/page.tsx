@@ -16,7 +16,7 @@ const TIMELINE = [
   {
     year: "2021",
     title: "The First Shop",
-    text: "Salon Chair Wala opens in Ulhasnagar under Redwal Furnitures OPC Pvt. Ltd. manufacturing our own furniture in-house from day one, on a smaller scale.",
+    text: "Salon Chair Wala opens in Ulhasnagar under Redwal Furniture OPC Pvt. Ltd. manufacturing our own furniture in-house from day one, on a smaller scale.",
   },
   {
     year: "2022",

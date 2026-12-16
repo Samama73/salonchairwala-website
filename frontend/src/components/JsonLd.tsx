@@ -5,7 +5,7 @@ export default function JsonLd() {
       {
         "@type": "Organization",
         "@id": "https://www.salonchairwala.com/#organization",
-        "name": "Redwal Furnitures OPC Pvt. Ltd.",
+        "name": "Redwal Furniture OPC Pvt. Ltd.",
         "alternateName": "Salon Chair Wala",
         "url": "https://www.salonchairwala.com",
         "logo": {
