@@ -9,14 +9,14 @@ import CaseStudyVideo from "../components/CaseStudyVideo";
 export const metadata: Metadata = {
   title: "Salon Furniture Supplier in Kozhikode | Salon Chair Wala",
   description:
-    "Setting up a salon in Kozhikode (Calicut)? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds with custom colors and warranty.",
+    "Setting up a salon in Kozhikode (Calicut)? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds with custom colors.",
   alternates: {
     canonical: "https://www.salonchairwala.com/kozhikode/",
   },
   openGraph: {
     title: "Salon Furniture Supplier in Kozhikode | Salon Chair Wala",
     description:
-      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Kozhikode with custom colors and warranty support.",
+      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Kozhikode with custom colors.",
     url: "https://www.salonchairwala.com/kozhikode/",
     images: ["/products/bubbly.webp"],
   },
@@ -96,8 +96,7 @@ export default function KozhikodePage() {
             <p className="text-gray-600 mt-6 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
               Salon Chair Wala manufactures and delivers salon chairs,
               shampoo units, manicure &amp; pedicure stations and facial
-              beds to salons across Kozhikode, with custom colours and
-              warranty included.
+              beds to salons across Kozhikode, with custom colours.
             </p>
             <div className="mt-8">
               <a

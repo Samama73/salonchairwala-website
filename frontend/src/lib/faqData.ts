@@ -11,9 +11,9 @@ export const commonFAQs: FAQ[] = [
       "Yes. All our salon chairs and furniture are available in custom colors and upholstery finishes to match your salon's interior theme. Share your preferred color or fabric sample with our team and we'll manufacture it accordingly.",
   },
   {
-    question: "What warranty do you provide?",
+    question: "Do you provide warranty or guarantee?",
     answer:
-      "Every product comes with a manufacturer warranty covering the hydraulic base, frame and structural components against manufacturing defects. Our team assists with genuine spare parts and after-sales support even after the warranty period.",
+       "No. Our salon furniture is sold as-is, without any warranty or guarantee. For spare parts or any other query after delivery, you can contact our team on WhatsApp.",
   },
   {
     question: "How long does delivery take?",

@@ -72,8 +72,9 @@ export default function TermsAndConditionsPage() {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-2">6. Discount Policy</h2>
         <p>
-          Any discount applied to the purchase will result in the exclusion
-          of warranty and guarantee provisions.
+          Any discount applied to the purchase does not change the terms of
+          sale. All products remain sold &ldquo;as is&rdquo;, without any
+          warranty or guarantee.
         </p>
       </section>
 

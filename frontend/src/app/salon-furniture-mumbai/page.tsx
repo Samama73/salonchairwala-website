@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Salon Furniture Manufacturer in Mumbai",
     description:
-      "Made in our Kalyan factory, delivered across Mumbai. Salon chairs, shampoo units, facial beds, custom colors and warranty.",
+      "Made in our Kalyan factory, delivered across Mumbai. Salon chairs, shampoo units, facial beds, custom colors.",
     url: "https://www.salonchairwala.com/salon-furniture-mumbai/",
     images: ["/products/bubbly.webp"],
   },
@@ -84,7 +84,7 @@ const mumbaiFaqs = [
   {
     question: "Is there a warranty on the furniture?",
     answer:
-      "Every product comes with a manufacturer warranty covering the hydraulic base, frame and structural components against manufacturing defects, along with after-sales support for genuine spare parts.",
+      "No. Our salon furniture is sold as-is, without any warranty or guarantee. For spare parts or any other query after delivery, you can contact our team on WhatsApp.",
   },
 ];
 

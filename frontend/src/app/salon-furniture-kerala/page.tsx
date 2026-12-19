@@ -10,14 +10,14 @@ import FAQAccordion from "../components/FAQAccordion";
 export const metadata: Metadata = {
   title: "Salon Furniture Manufacturer & Supplier in Kerala",
   description:
-    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings across Kerala — Kochi, Thiruvananthapuram, Kozhikode, Thrissur and beyond. Custom colors, warranty included.",
+    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings across Kerala — Kochi, Thiruvananthapuram, Kozhikode, Thrissur and beyond. Custom colors. ",
   alternates: {
     canonical: "https://www.salonchairwala.com/salon-furniture-kerala/",
   },
   openGraph: {
     title: "Salon Furniture Manufacturer & Supplier in Kerala",
     description:
-      "Premium salon furniture supply across Kerala — salon chairs, shampoo units, manicure & pedicure stations, facial beds and more. Custom colors, warranty, fast delivery.",
+      "Premium salon furniture supply across Kerala — salon chairs, shampoo units, manicure & pedicure stations, facial beds and more. Custom colors, fast delivery.",
     url: "https://www.salonchairwala.com/salon-furniture-kerala/",
     images: ["/products/bubbly.webp"],
   },
@@ -38,7 +38,7 @@ const keralaCities = [
   {
     name: "Kozhikode",
     slug: "kozhikode",
-    note: "A growing base of salon owners here are choosing us for custom-coloured furniture and complete interior fit-outs, backed by warranty support.",
+    note: "A growing base of salon owners here are choosing us for custom-coloured furniture and complete interior fit-outs.",
   },
   {
     name: "Thrissur",
@@ -72,7 +72,7 @@ const keralaFaqs = [
   {
     question: "Is there a warranty on salon furniture delivered to Kerala?",
     answer:
-      "Every product comes with a manufacturer warranty covering the hydraulic base, frame and structural components against manufacturing defects, along with after-sales support for genuine spare parts.",
+      "No. Our salon furniture is sold as-is, without any warranty or guarantee. For spare parts or any other query after delivery, you can contact our team on WhatsApp.",
   },
 ];
 
@@ -125,8 +125,7 @@ export default function SalonFurnitureKeralaPage() {
               Salon Chair Wala is a well-known name among salon owners across
               Kerala. We manufacture and deliver salon chairs, shampoo
               units, manicure &amp; pedicure stations and facial beds
-              straight from our factory, with custom colors and warranty
-              included.
+              straight from our factory, with custom colors.
             </p>
             <div className="mt-8">
               <a
@@ -169,7 +168,7 @@ export default function SalonFurnitureKeralaPage() {
             <div>
               <p className="text-white text-3xl sm:text-4xl font-black">✓</p>
               <p className="text-red-100 text-xs sm:text-sm uppercase tracking-wide mt-1">
-                Warranty Backed
+                Factory Direct
               </p>
             </div>
           </div>

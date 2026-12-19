@@ -61,7 +61,7 @@ const puneFaqs: FAQ[] = [
   {
     question: "What if a part breaks after installation?",
     answer:
-      "Structural components like the hydraulic base and frame are covered under manufacturer warranty. Contact our support team with your order details and we'll arrange genuine spare parts.",
+      "Please contact our support team on WhatsApp with your order details and we'll help you with spare parts.",
   },
   {
     question: "Can I see the furniture before ordering in bulk?",

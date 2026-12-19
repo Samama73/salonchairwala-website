@@ -24,7 +24,7 @@ export const blogPosts: BlogPost[] = [
       "Setting up a salon in a compact space doesn't mean you have to compromise on quality or client comfort. The right salon chair can make all the difference between a cramped-feeling salon and one that feels professional and welcoming.",
       "When choosing salon chairs for a small salon, prioritize compact footprint designs with a stable hydraulic base — this ensures durability without taking up excess floor space. Chairs like the BUBBLY or DIVA D from our collection are specifically engineered for space-optimized urban salon setups.",
       "Another important factor is upholstery material. Choose easy-to-clean, stain-resistant fabric since small salons often see higher chair turnover per square foot. Custom color options also help match the chair to your salon's existing interior theme without needing a full renovation.",
-      "Finally, always check the warranty and after-sales support offered by the manufacturer. A good warranty on the hydraulic pump and frame protects your investment for years of daily professional use.",
+      "Finally, always check the after-sales support and spare-part availability offered by the manufacturer. Good support keeps your chairs running through years of daily professional use.",
     ],
   },
   {
@@ -38,14 +38,14 @@ export const blogPosts: BlogPost[] = [
       "Choosing salon furniture is one of the most important decisions a salon owner makes — it directly affects client experience, staff efficiency, and your salon's overall brand image.",
       "Start by listing your must-have stations: styling chairs, shampoo/backwash units, manicure & pedicure stations, and facial beds. Prioritize based on your services and available floor space.",
       "For Mumbai's humid climate, look for furniture with moisture-resistant frames and ceramic basins (for shampoo chairs) that won't corrode over time. Ceramic basins used in units like our WAVE and EDEN shampoo chairs are built for exactly this kind of daily, high-usage environment.",
-      "Budget matters too — but the cheapest option often costs more in the long run due to frequent repairs. Look for manufacturers offering genuine warranty coverage and local (Mumbai-based) after-sales support, so replacement parts and servicing are quick and hassle-free.",
+      "Budget matters too — but the cheapest option often costs more in the long run due to frequent repairs. Look for manufacturers offering local (Mumbai-based) after-sales support, so replacement parts and servicing are quick and hassle-free.",
     ],
   },
   {
   slug: "barber-chair-buying-guide",
   title: "Barber Chair Buying Guide: What to Check Before You Buy (2026)",
   excerpt:
-    "Buying a barber chair for your shop? Here's what actually matters — hydraulics, recline mechanism, upholstery, and warranty — before you spend your money.",
+    "Buying a barber chair for your shop? Here's what actually matters — hydraulics, recline mechanism, upholstery, and after-sales support — before you spend your money.",
   coverImage: "/products/gmayur.webp",
   publishedDate: "2026-08-19",
   content: [
@@ -54,7 +54,7 @@ export const blogPosts: BlogPost[] = [
     "Next, check the recline mechanism. A good barber chair should recline smoothly for shaves and neck-tilt services without feeling loose or wobbly. Test this in person if you can, or ask for a video demo before ordering — recline mechanisms are hard to judge from photos alone.",
     "Upholstery matters more than it looks. Barber chairs see constant contact with hair clippings, water, and cleaning chemicals throughout the day. PU leather or vinyl with reinforced stitching holds up far better than fabric or low-grade synthetic leather, which tends to crack and peel within months.",
     "Base and footrest stability is often overlooked. A wide, weighted base prevents tipping when clients get in and out repeatedly through the day, and a footrest that doesn't wobble adds to the perceived quality of your shop, not just the chair itself.",
-    "Finally, ask about warranty specifics — not just 'warranty included,' but exactly what's covered: the hydraulic pump, the frame, or just the upholstery. Chairs like the Golden Mayur, manufactured in-house rather than resold from someone else's stock, tend to come with clearer, longer warranty terms because the maker controls the build quality end to end.",
+    "Finally, ask about after-sales support and spare-part availability. Chairs like the Golden Mayur, manufactured in-house rather than resold from someone else's stock, are easier to service because the maker controls the build quality end to end.",
   ],
 },
   {
@@ -122,7 +122,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "Ask five suppliers in Bangalore for a salon chair quote and you'll get five very different numbers — sometimes a ₹15,000 gap for what looks like the same chair in a photo. The confusion isn't pricing games, it's that 'salon chair' covers a huge range of build quality, and most listings don't explain why one costs more than another.",
       "At the entry level, expect ₹12,000–₹20,000 for a basic hydraulic pump, standard foam density, and synthetic leatherette. Fine for a low-traffic setup, but not built for a chair used 15+ times a day.",
-      "Most established salons in areas like Koramangala and Marathahalli land in the ₹22,000–₹35,000 range — commercial-grade hydraulics rated for daily heavy use, reinforced stitching, and usually a proper warranty on the pump and frame separately.",
+      "Most established salons in areas like Koramangala and Marathahalli land in the ₹22,000–₹35,000 range — commercial-grade hydraulics rated for daily heavy use, reinforced stitching, and usually better-built pumps and frames.",
       "Above ₹35,000, you're paying for finish and features — chrome bases, diamond-quilted upholstery, custom colors, or combo bundling with a matching shampoo unit. Worth it if the chair is front-and-center in a premium salon; unnecessary if it's a backup station.",
       "One thing specific to Bangalore: freight adds a real cost since most manufacturing hubs aren't local. Always ask if a quoted price includes delivery to your locality, or it's an easy way for the final bill to come in higher than expected.",
       "The short version — decide your usage level first (light, moderate, heavy daily traffic), then shop within that price band instead of chasing the cheapest number on the page.",

@@ -9,14 +9,14 @@ import CaseStudyVideo from "../components/CaseStudyVideo";
 export const metadata: Metadata = {
   title: "Salon Furniture Supplier in Thiruvananthapuram | Salon Chair Wala",
   description:
-    "Setting up a salon in Thiruvananthapuram (Trivandrum)? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds with custom colors and warranty.",
+    "Setting up a salon in Thiruvananthapuram (Trivandrum)? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds with custom colors.",
   alternates: {
     canonical: "https://www.salonchairwala.com/trivandrum/",
   },
   openGraph: {
     title: "Salon Furniture Supplier in Thiruvananthapuram | Salon Chair Wala",
     description:
-      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Thiruvananthapuram with custom colors and warranty support.",
+      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Thiruvananthapuram with custom colors.",
     url: "https://www.salonchairwala.com/trivandrum/",
     images: ["/products/bubbly.webp"],
   },
@@ -41,7 +41,7 @@ const trivandrumFaqs = [
   {
     question: "Is there a warranty on furniture delivered here?",
     answer:
-      "Every product comes with a manufacturer warranty on the hydraulic base, frame and structural components, along with after-sales support for spare parts.",
+      "No. Our salon furniture is sold as-is, without any warranty or guarantee. For spare parts or any other query after delivery, you can contact our team on WhatsApp.",
   },
 ];
 
@@ -97,7 +97,7 @@ export default function TrivandrumPage() {
               Salon Chair Wala manufactures and delivers salon chairs,
               shampoo units, manicure &amp; pedicure stations and facial
               beds to salons across Kerala's capital city, with custom
-              colours and warranty included.
+              colours.
             </p>
             <div className="mt-8">
               <a

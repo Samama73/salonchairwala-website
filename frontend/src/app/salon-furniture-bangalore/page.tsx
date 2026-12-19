@@ -12,14 +12,14 @@ import { categoryList, categoryInfo, slugifyCategory } from "@/lib/productData";
 export const metadata: Metadata = {
   title: "Salon Furniture Manufacturer & Supplier in Bangalore",
   description:
-    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Bangalore. Custom colors, warranty included, fast delivery across Bangalore.",
+    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Bangalore. Custom colors, fast delivery across Bangalore.",
   alternates: {
     canonical: "https://www.salonchairwala.com/salon-furniture-bangalore/",
   },
   openGraph: {
     title: "Salon Furniture Manufacturer & Supplier in Bangalore",
     description:
-      "Premium salon furniture supply in Bangalore — salon chairs, shampoo units, manicure & pedicure stations, facial beds and more. Custom colors, warranty, fast delivery.",
+      "Premium salon furniture supply in Bangalore — salon chairs, shampoo units, manicure & pedicure stations, facial beds and more. Custom colors, fast delivery.",
     url: "https://www.salonchairwala.com/salon-furniture-bangalore/",
     images: ["/products/bubbly.webp"],
   },
@@ -50,7 +50,7 @@ const bangaloreFaqs = [
   {
     question: "Is there a warranty on salon furniture delivered to Bangalore?",
     answer:
-      "Every product comes with a manufacturer warranty covering the hydraulic base, frame and structural components against manufacturing defects, along with after-sales support for genuine spare parts.",
+      "No. Our salon furniture is sold as-is, without any warranty or guarantee. For spare parts or any other query after delivery, you can contact our team on WhatsApp.",
   },
 ];
 
@@ -141,7 +141,7 @@ export default function SalonFurnitureBangalorePage() {
               furniture to salons across Bangalore — salon chairs, shampoo
               chairs, manicure &amp; pedicure stations, facial beds and salon
               furnishings, all delivered directly from our factory with
-              custom colors and warranty included.
+              custom colors.
             </p>
             <div className="mt-8">
               <a

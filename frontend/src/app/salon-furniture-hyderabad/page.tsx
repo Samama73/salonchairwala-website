@@ -12,14 +12,14 @@ import { categoryList, categoryInfo, slugifyCategory } from "@/lib/productData";
 export const metadata: Metadata = {
   title: "Salon Furniture Manufacturer & Supplier in Hyderabad",
   description:
-    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Hyderabad. Custom colors, warranty included, fast delivery across Hyderabad.",
+    "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Hyderabad. Custom colors, fast delivery across Hyderabad.",
   alternates: {
     canonical: "https://www.salonchairwala.com/salon-furniture-hyderabad/",
   },
   openGraph: {
     title: "Salon Furniture Manufacturer & Supplier in Hyderabad",
     description:
-      "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Hyderabad. Custom colors, warranty included, fast delivery across Hyderabad.",
+      "Salon Chair Wala supplies premium salon chairs, shampoo chairs, manicure & pedicure stations, facial beds and salon furnishings in Hyderabad. Custom colors, fast delivery across Hyderabad.",
     url: "https://www.salonchairwala.com/salon-furniture-hyderabad/",
     images: ["/products/wave.webp"],
   },
@@ -45,7 +45,7 @@ const hyderabadFaqs = [
   {
     question: "Do you replace parts if something breaks after installation?",
     answer:
-      "Yes, structural components like the hydraulic base and frame are covered under manufacturer warranty. If something needs replacing, contact our support team with your order details and we'll arrange genuine spare parts.",
+      "Please contact our support team on WhatsApp with your order details and we'll help you with spare parts.",
   },
   {
     question: "Can I see the furniture before ordering in bulk?",

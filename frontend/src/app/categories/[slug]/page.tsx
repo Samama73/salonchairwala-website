@@ -26,7 +26,7 @@ export async function generateMetadata({
 
   const info = categoryInfo[category];
   const title = `${category} - Buy Online in Mumbai`;
-  const description = `Shop premium ${category} from Salon Chair Wala, a trusted salon furniture manufacturer in Mumbai. ${info.tagline} Custom colors available, warranty included, pan-India delivery.`;
+  const description = `Shop premium ${category} from Salon Chair Wala, a trusted salon furniture manufacturer in Mumbai. ${info.tagline} Custom colors available, pan-India delivery.`;
 
   return {
     title,

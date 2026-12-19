@@ -9,14 +9,14 @@ import CaseStudyVideo from "../components/CaseStudyVideo";
 export const metadata: Metadata = {
   title: "Salon Furniture Supplier in Kochi | Chairs, Shampoo Units & More",
   description:
-    "Setting up or renovating a salon in Kochi? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds to Kochi with custom colors and warranty.",
+    "Setting up or renovating a salon in Kochi? Salon Chair Wala manufactures and ships hydraulic salon chairs, shampoo units, manicure stations and facial beds to Kochi with custom colors.",
   alternates: {
     canonical: "https://www.salonchairwala.com/kochi/",
   },
   openGraph: {
     title: "Salon Furniture Supplier in Kochi | Chairs, Shampoo Units & More",
     description:
-      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Kochi with custom colors and warranty support.",
+      "Hydraulic salon chairs, shampoo units, manicure stations and facial beds — delivered to Kochi with custom colors.",
     url: "https://www.salonchairwala.com/kochi/",
     images: ["/products/bubbly.webp"],
   },
@@ -94,7 +94,7 @@ export default function KochiPage() {
               Salon Chair Wala manufactures and delivers salon chairs,
               shampoo units, manicure &amp; pedicure stations and facial
               beds to salons across Kochi — from Marine Drive to Kakkanad
-              and Edappally — with custom colours and warranty included.
+              and Edappally — with custom colours.
             </p>
             <div className="mt-8">
               <a
